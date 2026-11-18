@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111714">
+  <meta name="description" content="Learn what Camera Butler's optional, local object detector does, what its boxes mean, and why it is not general scene understanding.">
+  <link rel="canonical" href="https://vj-madhu-dath.github.io/camera-butler/guides/on-device-object-detection.html">
+  <title>What Object Detection Can See — Camera Butler</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body class="site-page">
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="Camera Butler home"><span class="brand-icon">⌘</span> CAMERA<span>BUTLER</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="../">Home</a><a href="./">Guides</a><a href="../about.html">About</a></nav>
+    <a class="site-button site-button--small" href="../app/">Try the app <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="site-main site-main--narrow">
+    <nav class="site-breadcrumbs" aria-label="Breadcrumb"><a href="../">Home</a><span aria-hidden="true">/</span><a href="./">Guides</a><span aria-hidden="true">/</span><span>On-device object detection</span></nav>
+    <article class="site-article">
+      <header class="site-page-heading">
+        <p class="eyebrow">ON-DEVICE AI</p>
+        <h1>A box is a clue,<br><em>not understanding.</em></h1>
+        <p class="site-lede">Object detection can label familiar things in a frame. It cannot explain the moment or make the photograph for you.</p>
+      </header>
+      <div class="site-prose">
+        <h2>What the detector returns</h2>
+        <p>Camera Butler's optional detector analyzes an image frame and returns object labels with locations. The app can use one of those boxes as a framing cue. Its other composition suggestions come from simple rules and the shooting style you selected, not from an AI interpretation of the scene.</p>
+        <p>The detector may miss an object, identify it incorrectly, or choose a different box than you would. A label is a model prediction, not a statement about what matters in the photograph. You can turn detection off and use the manual tap-to-select guide instead.</p>
+
+        <h2>What “on-device” means here</h2>
+        <p>The model files and worker are included with the site. When you enable AI guidance, your browser loads those files from the site and processes frames locally in a worker. Camera Butler does not send frames to a remote inference API. The feature is optional; the illustrated demo and manual framing tools remain available without it.</p>
+        <p>For the underlying web task's inputs and outputs, see Google's <a href="https://developers.google.com/mediapipe/solutions/vision/object_detector/web_js" target="_blank" rel="noopener noreferrer">MediaPipe Object Detector guide for Web</a>. That documentation describes a general detection task; Camera Butler adds its own small framing behavior on top.</p>
+
+        <h2>Let your eye make the final call</h2>
+        <p>Use the box to notice a possible subject, then check the background, edges, light, and moment. If the detector's suggestion distracts you, switch it off. The point of a camera coach is to make another option visible—not to replace your attention.</p>
+        <p>Read <a href="../about.html#privacy">how Camera Butler handles camera frames</a>, or return to the <a href="../guides/">photography guides</a> for composition and horizon tips.</p>
+      </div>
+    </article>
+    <nav class="site-related" aria-label="More photography guides">
+      <a href="./level-horizon.html"><small>Previous guide</small><strong>A level horizon—and when to tilt the frame</strong></a>
+      <a href="../app/"><small>Try it</small><strong>Enable optional AI guidance in Camera Butler</strong></a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <a class="brand" href="../" aria-label="Camera Butler home"><span class="brand-icon">⌘</span> CAMERA<span>BUTLER</span></a>
+    <p>Made for the moment. <em>Not the cloud.</em></p>
+    <nav aria-label="More about Camera Butler"><a href="../app/">The app</a><a href="./">Guides</a><a href="../about.html">About</a></nav>
+  </footer>
+</body>
+</html>

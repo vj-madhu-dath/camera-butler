@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111714">
+  <meta name="description" content="How Camera Butler works, what stays on your device, and the limits of its camera, horizon, and object-detection guidance.">
+  <link rel="canonical" href="https://vj-madhu-dath.github.io/camera-butler/about.html">
+  <title>About Camera Butler — Your eye, a little assistance</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body class="site-page">
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Camera Butler home"><span class="brand-icon">⌘</span> CAMERA<span>BUTLER</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="./">Home</a>
+      <a href="./guides/">Guides</a>
+      <a href="./about.html" aria-current="page">About</a>
+    </nav>
+    <a class="site-button site-button--small" href="./app/">Try the app <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="site-main site-main--narrow">
+    <section class="site-page-heading">
+      <p class="eyebrow">MEET YOUR CAMERA BUTLER</p>
+      <h1>Your eye.<br><em>A little assistance.</em></h1>
+      <p class="site-lede">A small set of camera-side prompts for people who want to explore a frame without handing the photo to a service.</p>
+    </section>
+
+    <article class="site-prose">
+      <h2>What it does</h2>
+      <p>Choose portrait, landscape, architecture, or food and detail. Camera Butler offers a practical angle suggestion, a composition target, a grid, a rough brightness reading, and—on supported devices—an optional horizon sensor. You can also use the illustrated demo without camera access.</p>
+      <p>Optional object detection can find some familiar objects in the current view and help place a framing box. It does not understand the whole scene or decide whether a photograph is good. The composition prompts remain rule-based, and a manually selected subject is not tracked as the camera moves.</p>
+
+      <h2 id="privacy">What stays on your device</h2>
+      <p>The camera preview is read in the browser after you grant permission. When enabled, the object-detection model and its worker are served with this site; frames are processed locally rather than uploaded to an image API. Captures are created in the page and become files only when you choose to download them. This project has no account or application upload service.</p>
+      <p>Your browser still controls camera permission, device sensor access, and network requests for the site itself. Camera access generally requires a secure context such as HTTPS or localhost. Read <a href="https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia" target="_blank" rel="noopener noreferrer">MDN's guide to camera and microphone permissions</a> for browser-level details.</p>
+
+      <h2>What it does not do</h2>
+      <ul>
+        <li>It is not world-anchored augmented reality and does not measure subject distance or camera elevation.</li>
+        <li>Object detection can miss or mislabel a subject; it is optional and is not a substitute for your judgment.</li>
+        <li>Brightness is a rough average of the view, not a subject-specific exposure meter.</li>
+        <li>Horizon and camera support vary by browser and device. Check the result in the viewfinder.</li>
+      </ul>
+
+      <h2>A useful way to use it</h2>
+      <ol>
+        <li>Choose a shooting style or leave the illustrated demo open.</li>
+        <li>If you want a live view, enable the camera and grant permission in your browser.</li>
+        <li>Use the grid or tap a subject to explore a framing suggestion; tap again after you reframe.</li>
+        <li>Capture only when the composition feels right to you, then download the photo if you want to keep it.</li>
+      </ol>
+    </article>
+
+    <section class="site-cta">
+      <div><p class="eyebrow">A TOOL FOR THE MOMENT</p><h2>Try it with the camera off first.</h2></div>
+      <a class="site-button" href="./app/">Open the demo <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="./" aria-label="Camera Butler home"><span class="brand-icon">⌘</span> CAMERA<span>BUTLER</span></a>
+    <p>Made for the moment. <em>Not the cloud.</em></p>
+    <nav aria-label="More about Camera Butler"><a href="./app/">The app</a><a href="./guides/">Guides</a><a href="./">Home</a></nav>
+  </footer>
+</body>
+</html>
